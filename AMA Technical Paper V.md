@@ -2,7 +2,7 @@
 
 ---
 
-## Table of Contents
+## Questions
 1. [Command to Open Django Shell](#command-to-open-django-shell)
 2. [Recursion in Python](#recursion-in-python)
 3. [Global Keyword in Python](#global-keyword-in-python)
